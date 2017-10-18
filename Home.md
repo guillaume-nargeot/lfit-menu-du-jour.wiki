@@ -1,7 +1,13 @@
 TODO:
 - prevent the script to run on holidays
-  - can the pdf table provided [here](http://www.lfitokyo.org/index.php/infos-parents/calendrier-scolaire) be easily parsed?
+  - can the pdf table provided [here](http://www.lfitokyo.org/index.php/infos-parents/calendrier-scolaire) be easily parsed? (No...)
   - or better to find another simpler source of data? (intersect Japan national holidays and the relevant French school holiday calendar)
+    - already implemented logic to not run on Japan national holidays
+    - France school holidays are available here: https://www.data.gouv.fr/fr/datasets/le-calendrier-scolaire/
+      - LFIT seems to be in sync with zone C, apart for the last holidays before summer
+        - this one doesn't seem to be in sync with any other zone
+        - possibly adjusted to include the golden week
+        - can maybe try to find the logic behind this, or even ask it directly
 - use wget instead of curl:
   - `wget --server-response --spider $URL 2>&1 | grep "Last-Modified"`
 - if possible, extract the country flags and replace with emoji
