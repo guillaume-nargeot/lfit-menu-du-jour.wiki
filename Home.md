@@ -1,5 +1,6 @@
 TODO:
 - fix issue with 2017-11 menu, likely related to double quotes in the csv output of tabula
+  - probably have to merge current line with previous line in case current line starts with double quote
 - prevent the script to run on holidays
   - can the pdf table provided [here](http://www.lfitokyo.org/index.php/infos-parents/calendrier-scolaire) be easily parsed? (No...)
   - or better to find another simpler source of data? (intersect Japan national holidays and the relevant French school holiday calendar)
